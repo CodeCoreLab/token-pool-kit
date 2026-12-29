@@ -1,0 +1,22 @@
+[
+  {
+    "uid": "c73a5757-ab70-5bb0-a0be-fe2317b45c9d",
+    "accessToken": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJwbGFjZWhvbGRlciIsImV4cCI6NDEwMjQ0NDgwMCwiaWF0IjoxNzEzMTA0NDgwMH0.UEFDRUhPTERfU0lHTlRBVFVFX1JFQUxfRE9OT19VU0VfRElTVFJF",
+    "refreshToken": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJwbGFjZWhvbGRlciIsImV4cCI6NDEwMjQ0NDgwMCwiaWF0IjoxNzEzMTA0NDgwMH0.UEFDRUhPTERfU0lHTlRBVFVFX1JFQUxfRE9OT19VU0VfRElTVFJF",
+    "expiresAt": 1796466918,
+    "domain": "www.workbuddy.cn",
+    "nickname": "<REDACTED>",
+    "group": "",
+    "enterpriseId": ""
+  },
+  {
+    "uid": "7ae97039-5d27-5d21-baed-811d28b69504",
+    "accessToken": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJwbGFjZWhvbGRlciIsImV4cCI6NDEwMjQ0NDgwMCwiaWF0IjoxNzEzMTA0NDgwMH0.UEFDRUhPTERfU0lHTlRBVFVFX1JFQUxfRE9OT19VU0VfRElTVFJF",
+    "refreshToken": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJwbGFjZWhvbGRlciIsImV4cCI6NDEwMjQ0NDgwMCwiaWF0IjoxNzEzMTA0NDgwMH0.UEFDRUhPTERfU0lHTlRBVFVFX1JFQUxfRE9OT19VU0VfRElTVFJF",
+    "expiresAt": 1796296046,
+    "domain": "www.codebuddy.cn",
+    "nickname": "demo-****05",
+    "group": "",
+    "enterpriseId": ""
+  }
+]

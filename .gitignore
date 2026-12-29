@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 凭据与运行时产物
+.trae_token_cache.json
+
+# 备份文件（审计留痕，不入版本库）
+*.bak_*
+.env
+.env.*
+.trae_token_cache.json
+.trae_device_ids.json
+trae_import_payload.json
+trae_import_ledger.json
+probe_chat_result.json
+trae-accounts.json
+xhx-accounts.json
+buddy-accounts.json
+*-accounts.zip
+dist/
